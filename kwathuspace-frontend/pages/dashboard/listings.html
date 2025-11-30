@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Listings - KwathuSpace</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../../index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>KwathuSpace</span>
+            </a>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="auth-dropdown">
+                    <button class="auth-toggle">
+                        <i class="fas fa-user-circle"></i> John Banda
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="index.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                        <a href="profile.html"><i class="fas fa-user"></i> My Profile</a>
+                        <a href="listings.html" class="active"><i class="fas fa-home"></i> My Listings</a>
+                        <a href="payments.html"><i class="fas fa-credit-card"></i> Payments</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="dashboard-container container">
+            <div class="dashboard-sidebar">
+                <div class="sidebar-header">
+                    <div class="user-info">
+                        <div class="user-avatar">JB</div>
+                        <div>
+                            <div class="user-name">John Banda</div>
+                            <div class="user-role">Verified Agent</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <nav class="sidebar-nav">
+                    <a href="index.html" class="nav-item">
+                        <i class="fas fa-tachometer-alt"></i>
+                        Dashboard
+                    </a>
+                    <a href="profile.html" class="nav-item">
+                        <i class="fas fa-user"></i>
+                        My Profile
+                    </a>
+                    <a href="listings.html" class="nav-item active">
+                        <i class="fas fa-home"></i>
+                        My Listings
+                    </a>
+                    <a href="payments.html" class="nav-item">
+                        <i class="fas fa-credit-card"></i>
+                        Payments
+                    </a>
+                    <a href="analytics.html" class="nav-item">
+                        <i class="fas fa-chart-bar"></i>
+                        Analytics
+                    </a>
+                    <a href="support.html" class="nav-item">
+                        <i class="fas fa-headset"></i>
+                        Support
+                    </a>
+                </nav>
+            </div>
+            
+            <div class="dashboard-content">
+                <div class="dashboard-header">
+                    <h1>My Listings</h1>
+                    <button class="btn-primary">
+                        <i class="fas fa-plus"></i> Add New Listing
+                    </button>
+                </div>
+                
+                <!-- Listing Filters -->
+                <div class="listing-filters">
+                    <div class="filter-tabs">
+                        <button class="filter-tab active" data-filter="all">All Listings (12)</button>
+                        <button class="filter-tab" data-filter="verified">Verified (8)</button>
+                        <button class="filter-tab" data-filter="pending">Pending (3)</button>
+                        <button class="filter-tab" data-filter="draft">Draft (1)</button>
+                    </div>
+                    
+                    <div class="search-box">
+                        <input type="text" placeholder="Search listings..." class="form-input">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+                
+                <!-- Listings Table -->
+                <div class="listings-table">
+                    <div class="table-header">
+                        <div>Property</div>
+                        <div>Status</div>
+                        <div>Views</div>
+                        <div>Inquiries</div>
+                        <div>Actions</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="property-info">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=100" alt="Property">
+                            </div>
+                            <div>
+                                <div class="property-title">3-Bedroom House in Namiwawa</div>
+                                <div class="property-location">Blantyre • MK2,500,000</div>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="status-badge verified">Verified</span>
+                        </div>
+                        <div>247</div>
+                        <div>12</div>
+                        <div class="action-buttons">
+                            <button class="btn-icon" title="Edit">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="btn-icon" title="View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon" title="Boost">
+                                <i class="fas fa-rocket"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="property-info">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=100" alt="Property">
+                            </div>
+                            <div>
+                                <div class="property-title">Modern Apartment in Area 3</div>
+                                <div class="property-location">Lilongwe • MK1,500,000</div>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="status-badge verified">Verified</span>
+                        </div>
+                        <div>189</div>
+                        <div>8</div>
+                        <div class="action-buttons">
+                            <button class="btn-icon" title="Edit">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="btn-icon" title="View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon" title="Boost">
+                                <i class="fas fa-rocket"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="property-info">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=100" alt="Property">
+                            </div>
+                            <div>
+                                <div class="property-title">Commercial Plot in Limbe</div>
+                                <div class="property-location">Blantyre • MK5,000,000</div>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="status-badge pending">Pending Review</span>
+                        </div>
+                        <div>56</div>
+                        <div>3</div>
+                        <div class="action-buttons">
+                            <button class="btn-icon" title="Edit">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="btn-icon" title="View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon" title="Upload Documents">
+                                <i class="fas fa-upload"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Add Listing CTA -->
+                <div class="card text-center p-8 mt-8">
+                    <i class="fas fa-home fa-3x" style="color: var(--primary-color); margin-bottom: var(--space-lg);"></i>
+                    <h3>Ready to List Another Property?</h3>
+                    <p class="mt-2">Add a new listing to reach more potential buyers and renters</p>
+                    <button class="btn-primary mt-4">
+                        <i class="fas fa-plus"></i> Add New Listing
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="../../js/main.js"></script>
+</body>
+</html>

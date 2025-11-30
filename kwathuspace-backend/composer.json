@@ -1,0 +1,30 @@
+{
+    "name": "kwathuspace/backend",
+    "description": "KwathuSpace Backend API",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "ext-json": "*",
+        "ext-curl": "*",
+        "firebase/php-jwt": "^6.0",
+        "vlucas/phpdotenv": "^5.4",
+        "guzzlehttp/guzzle": "^7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "KwathuSpace\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Banana-farms tech company and geoconsultants",
+            "email": "novahiwa235@gmail.com"
+        }
+    ],
+    "config": {
+        "platform-check": false
+    }
+}

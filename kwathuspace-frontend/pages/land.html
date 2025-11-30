@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land & Plots - KwathuSpace</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>KwathuSpace</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="buy.html"><i class="fas fa-shopping-cart"></i> Buy</a></li>
+                <li><a href="rent.html"><i class="fas fa-key"></i> Rent</a></li>
+                <li><a href="land.html" class="active"><i class="fas fa-mountain"></i> Land</a></li>
+                <li><a href="agents.html"><i class="fas fa-user-tie"></i> Agents</a></li>
+                <li><a href="blog.html"><i class="fas fa-blog"></i> Blog</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-primary" id="listPropertyBtn">
+                    <i class="fas fa-plus"></i> List Your Property
+                </button>
+                <div class="auth-dropdown">
+                    <button class="auth-toggle">
+                        <i class="fas fa-user"></i> Sign In / Sign Up
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="login.html">Sign In</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Search Section -->
+        <section class="hero">
+            <div class="hero-content container">
+                <h1>Find Land & Plots in Malawi</h1>
+                <p>Discover verified land listings for residential, commercial, and agricultural use</p>
+                
+                <div class="search-box">
+                    <div class="search-filters">
+                        <div class="filter-group">
+                            <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                            <select id="locationFilter">
+                                <option value="">Any Location</option>
+                                <option value="blantyre">Blantyre</option>
+                                <option value="lilongwe">Lilongwe</option>
+                                <option value="mzuzu">Mzuzu</option>
+                                <option value="zomba">Zomba</option>
+                                <option value="mangochi">Mangochi</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label><i class="fas fa-tag"></i> Land Use</label>
+                            <select id="landUseFilter">
+                                <option value="">Any Use</option>
+                                <option value="residential">Residential</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="agricultural">Agricultural</option>
+                                <option value="industrial">Industrial</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label><i class="fas fa-tag"></i> Price Range</label>
+                            <select id="priceFilter">
+                                <option value="">Any Price</option>
+                                <option value="0-1000000">Under MK1M</option>
+                                <option value="1000000-5000000">MK1M - MK5M</option>
+                                <option value="5000000-20000000">MK5M - MK20M</option>
+                                <option value="20000000+">Over MK20M</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="verifiedOnly" checked>
+                            <span class="checkmark"></span>
+                            <i class="fas fa-shield-alt"></i> Show verified only
+                        </label>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: var(--space-xl);">
+                        <button class="btn-search" id="searchBtn">
+                            <i class="fas fa-search"></i> Search Land
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Land Grid -->
+        <section class="container">
+            <div class="section-header">
+                <h2>Available Land & Plots</h2>
+                <div class="sort-options">
+                    <select id="sortFilter" class="form-select">
+                        <option value="newest">Newest First</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="size">Largest First</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="listings-grid" id="searchResults">
+                <!-- Land listings will be loaded here -->
+            </div>
+            
+            <div class="text-center mt-8">
+                <button class="btn-secondary" id="loadMoreBtn">
+                    <i class="fas fa-spinner loading"></i> Load More Listings
+                </button>
+            </div>
+        </section>
+
+        <!-- Land Types -->
+        <section class="cta-section">
+            <div class="container text-center">
+                <h2>Types of Land Available</h2>
+                <div class="grid grid-3 mt-8">
+                    <div class="card text-center">
+                        <i class="fas fa-home fa-3x" style="color: var(--primary-color); margin-bottom: var(--space-lg);"></i>
+                        <h3>Residential Plots</h3>
+                        <p>Perfect for building your dream home in prime locations across Malawi.</p>
+                    </div>
+                    <div class="card text-center">
+                        <i class="fas fa-store fa-3x" style="color: var(--secondary-color); margin-bottom: var(--space-lg);"></i>
+                        <h3>Commercial Land</h3>
+                        <p>Strategic locations for business development and commercial projects.</p>
+                    </div>
+                    <div class="card text-center">
+                        <i class="fas fa-tractor fa-3x" style="color: var(--accent-color); margin-bottom: var(--space-lg);"></i>
+                        <h3>Agricultural Land</h3>
+                        <p>Fertile land suitable for farming and agricultural enterprises.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Verification Process -->
+        <section class="container">
+            <div class="card p-8 text-center">
+                <h2>Land Verification Process</h2>
+                <p class="mt-2">We ensure all land listings have proper documentation and clear titles</p>
+                
+                <div class="grid grid-4 mt-6">
+                    <div>
+                        <i class="fas fa-file-contract fa-2x" style="color: var(--primary-color);"></i>
+                        <h4 class="mt-2">Title Deed Check</h4>
+                    </div>
+                    <div>
+                        <i class="fas fa-map-marked-alt fa-2x" style="color: var(--secondary-color);"></i>
+                        <h4 class="mt-2">Boundary Verification</h4>
+                    </div>
+                    <div>
+                        <i class="fas fa-balance-scale fa-2x" style="color: var(--accent-color);"></i>
+                        <h4 class="mt-2">Legal Clearance</h4>
+                    </div>
+                    <div>
+                        <i class="fas fa-shield-alt fa-2x" style="color: var(--primary-color);"></i>
+                        <h4 class="mt-2">Ownership Confirmation</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="logo">
+                        <i class="fas fa-home"></i> KwathuSpace
+                    </h3>
+                    <p class="mt-2">Verified. Trusted. Malawian 🇲🇼</p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="mt-2">
+                        <li><a href="buy.html">Buy</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="land.html">Land</a></li>
+                        <li><a href="agents.html">Agents</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul class="mt-2">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="mt-2">
+                        <p><i class="fas fa-phone"></i> +265 123 456 789</p>
+                        <p><i class="fas fa-envelope"></i> info@kwathuspace.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Lilongwe, Malawi</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 KwathuSpace. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>

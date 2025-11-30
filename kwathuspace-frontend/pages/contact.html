@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - KwathuSpace</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>KwathuSpace</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="buy.html"><i class="fas fa-shopping-cart"></i> Buy</a></li>
+                <li><a href="rent.html"><i class="fas fa-key"></i> Rent</a></li>
+                <li><a href="land.html"><i class="fas fa-mountain"></i> Land</a></li>
+                <li><a href="agents.html"><i class="fas fa-user-tie"></i> Agents</a></li>
+                <li><a href="blog.html"><i class="fas fa-blog"></i> Blog</a></li>
+                <li><a href="contact.html" class="active"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-primary" id="listPropertyBtn">
+                    <i class="fas fa-plus"></i> List Your Property
+                </button>
+                <div class="auth-dropdown">
+                    <button class="auth-toggle">
+                        <i class="fas fa-user"></i> Sign In / Sign Up
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="login.html">Sign In</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Contact Hero -->
+        <section class="hero">
+            <div class="hero-content container text-center">
+                <h1>Get In Touch</h1>
+                <p>We're here to help with all your property needs</p>
+            </div>
+        </section>
+
+        <!-- Contact Methods -->
+        <section class="container">
+            <div class="grid grid-3">
+                <div class="card text-center p-6">
+                    <i class="fas fa-phone fa-2x" style="color: var(--primary-color); margin-bottom: var(--space-lg);"></i>
+                    <h3>Call Us</h3>
+                    <p class="mt-1">+265 123 456 789</p>
+                    <p class="text-small mt-2">Mon-Fri: 8:00 AM - 6:00 PM</p>
+                </div>
+                
+                <div class="card text-center p-6">
+                    <i class="fas fa-envelope fa-2x" style="color: var(--secondary-color); margin-bottom: var(--space-lg);"></i>
+                    <h3>Email Us</h3>
+                    <p class="mt-1">info@kwathuspace.com</p>
+                    <p class="text-small mt-2">We respond within 24 hours</p>
+                </div>
+                
+                <div class="card text-center p-6">
+                    <i class="fas fa-map-marker-alt fa-2x" style="color: var(--accent-color); margin-bottom: var(--space-lg);"></i>
+                    <h3>Visit Us</h3>
+                    <p class="mt-1">Lilongwe, Malawi</p>
+                    <p class="text-small mt-2">By appointment only</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form & Info -->
+        <section class="container">
+            <div class="grid grid-2 gap-8">
+                <div>
+                    <h2>Send us a Message</h2>
+                    <form class="contact-form mt-4">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Subject</label>
+                            <select class="form-select" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="verification">Verification Process</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="complaint">Complaint</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-input" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <div>
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-list mt-4">
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                How does property verification work?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Our verification process includes document validation, ownership confirmation, and physical inspection where necessary to ensure all listings are legitimate.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                What are the fees for listing a property?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Basic listings are free. Verification costs MK5,000-10,000 per property, and featured listings range from MK15,000-40,000 depending on duration and placement.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                How long does verification take?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Typically 2-3 business days once all required documents are submitted and payment is confirmed.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Can I list multiple properties?
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Yes! Agents and property owners can list multiple properties. We offer bulk verification discounts for agents with multiple listings.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Office Locations -->
+        <section class="container">
+            <div class="card p-8">
+                <h2 class="text-center">Our Office Locations</h2>
+                <div class="grid grid-2 mt-6">
+                    <div class="text-center">
+                        <h3><i class="fas fa-city"></i> Lilongwe Office</h3>
+                        <p class="mt-2">City Center, Area 3<br>Lilongwe, Malawi</p>
+                        <p class="mt-2"><strong>Phone:</strong> +265 123 456 789</p>
+                    </div>
+                    <div class="text-center">
+                        <h3><i class="fas fa-building"></i> Blantyre Office</h3>
+                        <p class="mt-2">Victoria Avenue<br>Blantyre, Malawi</p>
+                        <p class="mt-2"><strong>Phone:</strong> +265 987 654 321</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="logo">
+                        <i class="fas fa-home"></i> KwathuSpace
+                    </h3>
+                    <p class="mt-2">Verified. Trusted. Malawian 🇲🇼</p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="mt-2">
+                        <li><a href="buy.html">Buy</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="land.html">Land</a></li>
+                        <li><a href="agents.html">Agents</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul class="mt-2">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="mt-2">
+                        <p><i class="fas fa-phone"></i> +265 123 456 789</p>
+                        <p><i class="fas fa-envelope"></i> info@kwathuspace.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Lilongwe, Malawi</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 KwathuSpace. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>

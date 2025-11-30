@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & News - KwathuSpace</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>KwathuSpace</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="buy.html"><i class="fas fa-shopping-cart"></i> Buy</a></li>
+                <li><a href="rent.html"><i class="fas fa-key"></i> Rent</a></li>
+                <li><a href="land.html"><i class="fas fa-mountain"></i> Land</a></li>
+                <li><a href="agents.html"><i class="fas fa-user-tie"></i> Agents</a></li>
+                <li><a href="blog.html" class="active"><i class="fas fa-blog"></i> Blog</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-primary" id="listPropertyBtn">
+                    <i class="fas fa-plus"></i> List Your Property
+                </button>
+                <div class="auth-dropdown">
+                    <button class="auth-toggle">
+                        <i class="fas fa-user"></i> Sign In / Sign Up
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="login.html">Sign In</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Blog Hero -->
+        <section class="hero">
+            <div class="hero-content container text-center">
+                <h1>KwathuSpace Blog</h1>
+                <p>Real estate insights, market trends, and property tips for Malawi</p>
+            </div>
+        </section>
+
+        <!-- Blog Categories -->
+        <section class="container">
+            <div class="blog-categories">
+                <button class="category-btn active" data-category="all">All Articles</button>
+                <button class="category-btn" data-category="market">Market Watch</button>
+                <button class="category-btn" data-category="tips">Buying Tips</button>
+                <button class="category-btn" data-category="verified">Verified Stories</button>
+                <button class="category-btn" data-category="legal">Legal Guide</button>
+            </div>
+        </section>
+
+        <!-- Featured Post -->
+        <section class="container">
+            <div class="featured-post card p-8">
+                <div class="grid grid-2 items-center">
+                    <div>
+                        <span class="post-category featured">Featured</span>
+                        <h2 class="mt-2">Malawi Property Market Outlook 2025</h2>
+                        <p class="post-excerpt mt-2">Analysis of current trends and predictions for the real estate market in Blantyre, Lilongwe, and beyond. What buyers and investors need to know.</p>
+                        <div class="post-meta mt-4">
+                            <div class="author-info">
+                                <div class="author-avatar">KS</div>
+                                <div>
+                                    <div class="author-name">KwathuSpace Team</div>
+                                    <div class="post-date">January 15, 2025 • 8 min read</div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="blog-post.html" class="btn-primary mt-4">Read Full Article</a>
+                    </div>
+                    <div class="featured-post-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600" alt="Property Market" style="border-radius: var(--radius-lg);">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Grid -->
+        <section class="container">
+            <div class="blog-grid" id="blogPosts">
+                <!-- Blog posts will be loaded here -->
+            </div>
+            
+            <div class="text-center mt-8">
+                <button class="btn-secondary" id="loadMorePosts">
+                    <i class="fas fa-spinner loading"></i> Load More Articles
+                </button>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="cta-section">
+            <div class="container text-center">
+                <h2>Stay Updated with Market Insights</h2>
+                <p class="mt-2">Get the latest property news and tips delivered to your inbox</p>
+                
+                <div class="newsletter-form mt-6" style="max-width: 500px; margin: 0 auto;">
+                    <div class="flex" style="gap: var(--space-sm);">
+                        <input type="email" class="form-input" placeholder="Enter your email" style="flex: 1;">
+                        <button class="btn-primary">Subscribe</button>
+                    </div>
+                    <p class="text-small mt-2">No spam, unsubscribe at any time</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="logo">
+                        <i class="fas fa-home"></i> KwathuSpace
+                    </h3>
+                    <p class="mt-2">Verified. Trusted. Malawian 🇲🇼</p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="mt-2">
+                        <li><a href="buy.html">Buy</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="land.html">Land</a></li>
+                        <li><a href="agents.html">Agents</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul class="mt-2">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="mt-2">
+                        <p><i class="fas fa-phone"></i> +265 123 456 789</p>
+                        <p><i class="fas fa-envelope"></i> info@kwathuspace.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Lilongwe, Malawi</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 KwathuSpace. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>

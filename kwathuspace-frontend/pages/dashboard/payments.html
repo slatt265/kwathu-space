@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payments - KwathuSpace</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../../index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>KwathuSpace</span>
+            </a>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="auth-dropdown">
+                    <button class="auth-toggle">
+                        <i class="fas fa-user-circle"></i> John Banda
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="index.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                        <a href="profile.html"><i class="fas fa-user"></i> My Profile</a>
+                        <a href="listings.html"><i class="fas fa-home"></i> My Listings</a>
+                        <a href="payments.html" class="active"><i class="fas fa-credit-card"></i> Payments</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="dashboard-container container">
+            <div class="dashboard-sidebar">
+                <div class="sidebar-header">
+                    <div class="user-info">
+                        <div class="user-avatar">JB</div>
+                        <div>
+                            <div class="user-name">John Banda</div>
+                            <div class="user-role">Verified Agent</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <nav class="sidebar-nav">
+                    <a href="index.html" class="nav-item">
+                        <i class="fas fa-tachometer-alt"></i>
+                        Dashboard
+                    </a>
+                    <a href="profile.html" class="nav-item">
+                        <i class="fas fa-user"></i>
+                        My Profile
+                    </a>
+                    <a href="listings.html" class="nav-item">
+                        <i class="fas fa-home"></i>
+                        My Listings
+                    </a>
+                    <a href="payments.html" class="nav-item active">
+                        <i class="fas fa-credit-card"></i>
+                        Payments
+                    </a>
+                    <a href="analytics.html" class="nav-item">
+                        <i class="fas fa-chart-bar"></i>
+                        Analytics
+                    </a>
+                    <a href="support.html" class="nav-item">
+                        <i class="fas fa-headset"></i>
+                        Support
+                    </a>
+                </nav>
+            </div>
+            
+            <div class="dashboard-content">
+                <div class="dashboard-header">
+                    <h1>Payments & Billing</h1>
+                    <div class="balance-info">
+                        <span>Current Balance:</span>
+                        <strong>MK 0.00</strong>
+                    </div>
+                </div>
+                
+                <!-- Payment Methods -->
+                <div class="card">
+                    <h3>Payment Methods</h3>
+                    <div class="payment-methods mt-4">
+                        <div class="payment-method active">
+                            <i class="fab fa-cc-mastercard"></i>
+                            <div>
+                                <strong>Mastercard •••• 4242</strong>
+                                <p>Expires 12/2025</p>
+                            </div>
+                            <button class="btn-link">Edit</button>
+                        </div>
+                        
+                        <div class="payment-method">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div>
+                                <strong>Airtel Money</strong>
+                                <p>+265 991 234 567</p>
+                            </div>
+                            <button class="btn-link">Edit</button>
+                        </div>
+                        
+                        <div class="payment-method">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div>
+                                <strong>TNM Mpamba</strong>
+                                <p>+265 991 234 567</p>
+                            </div>
+                            <button class="btn-link">Edit</button>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-secondary mt-4">
+                        <i class="fas fa-plus"></i> Add Payment Method
+                    </button>
+                </div>
+                
+                <!-- Recent Transactions -->
+                <div class="card mt-8">
+                    <h3>Recent Transactions</h3>
+                    <div class="transactions-table mt-4">
+                        <div class="table-header">
+                            <div>Date</div>
+                            <div>Description</div>
+                            <div>Amount</div>
+                            <div>Status</div>
+                        </div>
+                        
+                        <div class="table-row">
+                            <div>Jan 15, 2025</div>
+                            <div>Property Verification - 3-Bedroom House</div>
+                            <div>MK 7,500</div>
+                            <div><span class="status-badge completed">Completed</span></div>
+                        </div>
+                        
+                        <div class="table-row">
+                            <div>Jan 10, 2025</div>
+                            <div>Featured Listing Boost - Modern Apartment</div>
+                            <div>MK 25,000</div>
+                            <div><span class="status-badge completed">Completed</span></div>
+                        </div>
+                        
+                        <div class="table-row">
+                            <div>Jan 5, 2025</div>
+                            <div>Agent Verification Fee</div>
+                            <div>MK 25,000</div>
+                            <div><span class="status-badge completed">Completed</span></div>
+                        </div>
+                        
+                        <div class="table-row">
+                            <div>Dec 28, 2024</div>
+                            <div>Property Verification - Commercial Plot</div>
+                            <div>MK 10,000</div>
+                            <div><span class="status-badge pending">Pending</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Payment Plans -->
+                <div class="card mt-8">
+                    <h3>Available Services</h3>
+                    <div class="payment-plans grid grid-3 mt-4">
+                        <div class="plan-card">
+                            <h4>Property Verification</h4>
+                            <div class="plan-price">MK 5,000 - 10,000</div>
+                            <p>Get your property verified with our trusted verification process</p>
+                            <button class="btn-primary w-full mt-4">Verify Property</button>
+                        </div>
+                        
+                        <div class="plan-card featured">
+                            <div class="plan-badge">Popular</div>
+                            <h4>Featured Listing</h4>
+                            <div class="plan-price">MK 15,000 - 40,000</div>
+                            <p>Boost your property to the top of search results</p>
+                            <button class="btn-primary w-full mt-4">Boost Listing</button>
+                        </div>
+                        
+                        <div class="plan-card">
+                            <h4>Agent Verification</h4>
+                            <div class="plan-price">MK 25,000/year</div>
+                            <p>Become a verified agent and build trust with clients</p>
+                            <button class="btn-primary w-full mt-4">Verify Account</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="../../js/main.js"></script>
+</body>
+</html>

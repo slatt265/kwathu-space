@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - KwathuSpace</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../../index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>KwathuSpace</span>
+            </a>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="auth-dropdown">
+                    <button class="auth-toggle">
+                        <i class="fas fa-user-circle"></i> John Banda
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="index.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                        <a href="profile.html" class="active"><i class="fas fa-user"></i> My Profile</a>
+                        <a href="listings.html"><i class="fas fa-home"></i> My Listings</a>
+                        <a href="payments.html"><i class="fas fa-credit-card"></i> Payments</a>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="dashboard-container container">
+            <div class="dashboard-sidebar">
+                <div class="sidebar-header">
+                    <div class="user-info">
+                        <div class="user-avatar">JB</div>
+                        <div>
+                            <div class="user-name">John Banda</div>
+                            <div class="user-role">Verified Agent</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <nav class="sidebar-nav">
+                    <a href="index.html" class="nav-item">
+                        <i class="fas fa-tachometer-alt"></i>
+                        Dashboard
+                    </a>
+                    <a href="profile.html" class="nav-item active">
+                        <i class="fas fa-user"></i>
+                        My Profile
+                    </a>
+                    <a href="listings.html" class="nav-item">
+                        <i class="fas fa-home"></i>
+                        My Listings
+                    </a>
+                    <a href="payments.html" class="nav-item">
+                        <i class="fas fa-credit-card"></i>
+                        Payments
+                    </a>
+                    <a href="analytics.html" class="nav-item">
+                        <i class="fas fa-chart-bar"></i>
+                        Analytics
+                    </a>
+                    <a href="support.html" class="nav-item">
+                        <i class="fas fa-headset"></i>
+                        Support
+                    </a>
+                </nav>
+            </div>
+            
+            <div class="dashboard-content">
+                <div class="dashboard-header">
+                    <h1>My Profile</h1>
+                    <div class="verification-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        Verified Agent
+                    </div>
+                </div>
+                
+                <div class="profile-content">
+                    <div class="grid grid-2 gap-8">
+                        <!-- Personal Information -->
+                        <div class="card">
+                            <h3>Personal Information</h3>
+                            <form class="mt-4">
+                                <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-input" value="John Banda">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-input" value="john.banda@email.com">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-input" value="+265 991 234 567">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Agency Name</label>
+                                    <input type="text" class="form-input" value="Banda Real Estate">
+                                </div>
+                                
+                                <button type="submit" class="btn-primary">Update Information</button>
+                            </form>
+                        </div>
+                        
+                        <!-- Verification Status -->
+                        <div class="card">
+                            <h3>Verification Status</h3>
+                            <div class="verification-status mt-4">
+                                <div class="status-item verified">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Identity Verified</strong>
+                                        <p>National ID confirmed</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="status-item verified">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Business Registered</strong>
+                                        <p>Business license validated</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="status-item pending">
+                                    <i class="fas fa-clock"></i>
+                                    <div>
+                                        <strong>Professional Certification</strong>
+                                        <p>Under review</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-6">
+                                <h4>Verification Documents</h4>
+                                <div class="documents-list mt-2">
+                                    <div class="document-item">
+                                        <i class="fas fa-file-pdf"></i>
+                                        <span>national_id.pdf</span>
+                                        <button class="btn-link">Reupload</button>
+                                    </div>
+                                    <div class="document-item">
+                                        <i class="fas fa-file-pdf"></i>
+                                        <span>business_license.pdf</span>
+                                        <button class="btn-link">Reupload</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Change Password -->
+                    <div class="card mt-8">
+                        <h3>Change Password</h3>
+                        <form class="mt-4">
+                            <div class="form-group">
+                                <label class="form-label">Current Password</label>
+                                <input type="password" class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">New Password</label>
+                                <input type="password" class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Confirm New Password</label>
+                                <input type="password" class="form-input">
+                            </div>
+                            
+                            <button type="submit" class="btn-primary">Update Password</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="../../js/main.js"></script>
+</body>
+</html>

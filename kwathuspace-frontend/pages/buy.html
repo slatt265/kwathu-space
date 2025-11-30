@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Properties - KwathuSpace</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>KwathuSpace</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="buy.html" class="active"><i class="fas fa-shopping-cart"></i> Buy</a></li>
+                <li><a href="rent.html"><i class="fas fa-key"></i> Rent</a></li>
+                <li><a href="land.html"><i class="fas fa-mountain"></i> Land</a></li>
+                <li><a href="agents.html"><i class="fas fa-user-tie"></i> Agents</a></li>
+                <li><a href="blog.html"><i class="fas fa-blog"></i> Blog</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-primary" id="listPropertyBtn">
+                    <i class="fas fa-plus"></i> List Your Property
+                </button>
+                <div class="auth-dropdown">
+                    <button class="auth-toggle">
+                        <i class="fas fa-user"></i> Sign In / Sign Up
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="login.html">Sign In</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Search Section -->
+        <section class="hero">
+            <div class="hero-content container">
+                <h1>Find Your Dream Home in Malawi</h1>
+                <p>Browse verified properties for sale across the country</p>
+                
+                <div class="search-box">
+                    <div class="search-filters">
+                        <div class="filter-group">
+                            <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                            <select id="locationFilter">
+                                <option value="">Any Location</option>
+                                <option value="blantyre">Blantyre</option>
+                                <option value="lilongwe">Lilongwe</option>
+                                <option value="mzuzu">Mzuzu</option>
+                                <option value="zomba">Zomba</option>
+                                <option value="mangochi">Mangochi</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label><i class="fas fa-building"></i> Property Type</label>
+                            <select id="propertyTypeFilter">
+                                <option value="">Any Type</option>
+                                <option value="house">House</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="villa">Villa</option>
+                                <option value="commercial">Commercial</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label><i class="fas fa-tag"></i> Price Range</label>
+                            <select id="priceFilter">
+                                <option value="">Any Price</option>
+                                <option value="0-1000000">Under MK1M</option>
+                                <option value="1000000-5000000">MK1M - MK5M</option>
+                                <option value="5000000-10000000">MK5M - MK10M</option>
+                                <option value="10000000+">Over MK10M</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="verifiedOnly" checked>
+                            <span class="checkmark"></span>
+                            <i class="fas fa-shield-alt"></i> Show verified only
+                        </label>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: var(--space-xl);">
+                        <button class="btn-search" id="searchBtn">
+                            <i class="fas fa-search"></i> Search Properties
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Properties Grid -->
+        <section class="container">
+            <div class="section-header">
+                <h2>Properties For Sale</h2>
+                <div class="sort-options">
+                    <select id="sortFilter" class="form-select">
+                        <option value="newest">Newest First</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="verified">Verified First</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="listings-grid" id="searchResults">
+                <!-- Properties will be loaded here -->
+            </div>
+            
+            <div class="text-center mt-8">
+                <button class="btn-secondary" id="loadMoreBtn">
+                    <i class="fas fa-spinner loading"></i> Load More Properties
+                </button>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="cta-section">
+            <div class="container text-center">
+                <h2>Why Buy Through KwathuSpace?</h2>
+                <div class="grid grid-3 mt-8">
+                    <div class="card text-center">
+                        <i class="fas fa-shield-alt fa-3x" style="color: var(--secondary-color); margin-bottom: var(--space-lg);"></i>
+                        <h3>Verified Properties</h3>
+                        <p>All listings are thoroughly verified to ensure legitimacy and accurate information.</p>
+                    </div>
+                    <div class="card text-center">
+                        <i class="fas fa-user-tie fa-3x" style="color: var(--primary-color); margin-bottom: var(--space-lg);"></i>
+                        <h3>Trusted Agents</h3>
+                        <p>Work with verified real estate professionals with proven track records.</p>
+                    </div>
+                    <div class="card text-center">
+                        <i class="fas fa-lock fa-3x" style="color: var(--accent-color); margin-bottom: var(--space-lg);"></i>
+                        <h3>Secure Process</h3>
+                        <p>Safe and transparent property buying process with proper documentation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="logo">
+                        <i class="fas fa-home"></i> KwathuSpace
+                    </h3>
+                    <p class="mt-2">Verified. Trusted. Malawian 🇲🇼</p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="mt-2">
+                        <li><a href="buy.html">Buy</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="land.html">Land</a></li>
+                        <li><a href="agents.html">Agents</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul class="mt-2">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="mt-2">
+                        <p><i class="fas fa-phone"></i> +265 123 456 789</p>
+                        <p><i class="fas fa-envelope"></i> info@kwathuspace.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Lilongwe, Malawi</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 KwathuSpace. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>

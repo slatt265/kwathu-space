@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KwathuSpace - Verified. Trusted. Malawian</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>KwathuSpace</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="pages/buy.html"><i class="fas fa-shopping-cart"></i> Buy</a></li>
+                <li><a href="pages/rent.html"><i class="fas fa-key"></i> Rent</a></li>
+                <li><a href="pages/land.html"><i class="fas fa-mountain"></i> Land</a></li>
+                <li><a href="pages/agents.html"><i class="fas fa-user-tie"></i> Agents</a></li>
+                <li><a href="pages/blog.html"><i class="fas fa-blog"></i> Blog</a></li>
+                <li><a href="pages/contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-primary" id="listPropertyBtn">
+                    <i class="fas fa-plus"></i> List Your Property
+                </button>
+                <div class="auth-dropdown">
+                    <button class="auth-toggle">
+                        <i class="fas fa-user"></i> Sign In / Sign Up
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="pages/login.html">Sign In</a>
+                        <a href="pages/signup.html">Sign Up</a>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content container">
+            <h1>Find Your Perfect Property in Malawi</h1>
+            <p>Verified listings from trusted agents and owners</p>
+            
+            <div class="search-box">
+                <div class="search-filters">
+                    <div class="filter-group">
+                        <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                        <select id="locationFilter">
+                            <option value="">Any Location</option>
+                            <option value="blantyre">Blantyre</option>
+                            <option value="lilongwe">Lilongwe</option>
+                            <option value="mzuzu">Mzuzu</option>
+                            <option value="zomba">Zomba</option>
+                            <option value="mangochi">Mangochi</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label><i class="fas fa-building"></i> Property Type</label>
+                        <select id="propertyTypeFilter">
+                            <option value="">Any Type</option>
+                            <option value="house">House</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="land">Land</option>
+                            <option value="commercial">Commercial</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label><i class="fas fa-tag"></i> Price Range</label>
+                        <select id="priceFilter">
+                            <option value="">Any Price</option>
+                            <option value="0-50000">Under MK50,000</option>
+                            <option value="50000-200000">MK50,000 - MK200,000</option>
+                            <option value="200000-500000">MK200,000 - MK500,000</option>
+                            <option value="500000+">Over MK500,000</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="verifiedOnly">
+                        <span class="checkmark"></span>
+                        <i class="fas fa-shield-alt"></i> Show verified only
+                    </label>
+                </div>
+                
+                <div style="text-align: center; margin-top: var(--space-xl);">
+                    <button class="btn-search" id="searchBtn">
+                        <i class="fas fa-search"></i> Search Properties
+                    </button>
+                    <button class="btn-link" id="advancedFiltersBtn">
+                        Advanced Filters <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+
+                <div class="advanced-filters" id="advancedFilters">
+                    <div class="search-filters">
+                        <div class="filter-group">
+                            <label>Bedrooms</label>
+                            <select>
+                                <option value="">Any</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Bathrooms</label>
+                            <select>
+                                <option value="">Any</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Furnished</label>
+                            <select>
+                                <option value="">Any</option>
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings Section -->
+    <section class="featured-listings container">
+        <div class="section-header">
+            <h2><i class="fas fa-trophy"></i> Featured & Verified Properties</h2>
+            <a href="pages/buy.html" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="listings-grid" id="featuredListings">
+            <!-- Featured listings will be loaded dynamically -->
+        </div>
+    </section>
+
+    <!-- Explore Districts Section -->
+    <section class="districts-section">
+        <div class="container">
+            <h2 class="text-center mb-6">Explore Properties by District</h2>
+            <div class="districts-grid">
+                <a href="pages/buy.html?location=blantyre" class="district-card">
+                    <div class="district-image">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3>Blantyre</h3>
+                    <p>Commercial hub with diverse properties</p>
+                </a>
+                <a href="pages/buy.html?location=lilongwe" class="district-card">
+                    <div class="district-image">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3>Lilongwe</h3>
+                    <p>Capital city opportunities</p>
+                </a>
+                <a href="pages/buy.html?location=mzuzu" class="district-card">
+                    <div class="district-image">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Mzuzu</h3>
+                    <p>Northern region gems</p>
+                </a>
+                <a href="pages/buy.html?location=zomba" class="district-card">
+                    <div class="district-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Zomba</h3>
+                    <p>Academic center properties</p>
+                </a>
+                <a href="pages/buy.html?location=mangochi" class="district-card">
+                    <div class="district-image">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3>Mangochi</h3>
+                    <p>Lakeside retreats</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container text-center">
+            <h2>Join the verified network of trusted agents and property owners</h2>
+            <p class="mt-2">Get your properties verified and reach serious buyers</p>
+            <div class="cta-buttons mt-6">
+                <a href="pages/signup.html?type=agent" class="btn-primary">
+                    <i class="fas fa-user-tie"></i> Become a Verified Agent
+                </a>
+                <a href="pages/signup.html?type=owner" class="btn-secondary">
+                    <i class="fas fa-home"></i> List Your Property Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials container">
+        <h2 class="text-center mb-6">What Our Verified Partners Say</h2>
+        <div class="testimonials-carousel" id="testimonialsCarousel">
+            <!-- Testimonials will be loaded dynamically -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="logo">
+                        <i class="fas fa-home"></i> KwathuSpace
+                    </h3>
+                    <p class="mt-2">Verified. Trusted. Malawian 🇲🇼</p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="mt-2">
+                        <li><a href="pages/buy.html">Buy</a></li>
+                        <li><a href="pages/rent.html">Rent</a></li>
+                        <li><a href="pages/land.html">Land</a></li>
+                        <li><a href="pages/agents.html">Agents</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul class="mt-2">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="mt-2">
+                        <p><i class="fas fa-phone"></i> +265 123 456 789</p>
+                        <p><i class="fas fa-envelope"></i> info@kwathuspace.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Lilongwe, Malawi</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 KwathuSpace. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
